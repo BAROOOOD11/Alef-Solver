@@ -88,5 +88,22 @@ luv from owls <3
 
 ## Credits
 
+### Original project
+
+Originally created by [Owlsnet](https://github.com/Owlsnet/alef-solver).
+
+### Updates in this release
+
+Updated by [BAROOOOD11](https://github.com/BAROOOOD11) for version 0.7.1:
+
+- Added a popup action to open **View All Classes** from Alef Home, detect the class cards, and save the list locally.
+- Added checkboxes to select classes and a **Solve selected subjects** action to process lessons in each selected class.
+- Added class-loading fixtures and popup tests, and documented the new workflow.
+
+Original project: [github.com/Owlsnet/alef-solver](https://github.com/Owlsnet/alef-solver).
+
+
+## Credits
+
 Originally created by [Owlsnet](https://github.com/Owlsnet/alef-solver).
 This upgraded release continues and expands the original Alef Solver project.
